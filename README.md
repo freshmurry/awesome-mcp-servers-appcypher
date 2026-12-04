@@ -152,6 +152,9 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- [FAR/DFAR Clause Mapper](https://clauses.murryconsultancy.com)<sup><sup>⭐</sup></sup> - Deterministic FAR and DFARS clause extraction: every clause reference in solicitation text with official titles from a 986-clause table (acquisition.gov + eCFR), occurrence counts, and review actions. Remote MCP server with an anonymous evaluation tier.
+- [RFP Compliance Matrix](https://matrix.murryconsultancy.com)<sup><sup>⭐</sup></sup> - Deterministic RFP requirement extraction and compliance matrices for proposal agents: every shall/must obligation categorized, prioritized, and source-traceable with FAR/DFARS crosswalks, risk ratings, and win themes. Remote MCP server with an anonymous evaluation tier.
+- [RFx Acronyms](https://acronyms.murryconsultancy.com)<sup><sup>⭐</sup></sup> - 1,792 federal contracting and proposal acronyms for agents: lookup, search, and in-place expansion inside proposal text. Remote MCP server with an anonymous evaluation tier.
 
 
 <br />
